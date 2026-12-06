@@ -1,13 +1,13 @@
 {
   "background_color": "#ffffff",
-  "dir": "ltr",
+  "dir": "rtl",
   "display": "standalone",
   "name": "صدقة جارية",
-  "orientation": "any",
-  "scope": "/",
+  "orientation": "portrait",
+  "scope": "sadaqa-pwa",
   "short_name": "اسلام حافظ",
-  "start_url": "/",
-  "theme_color": "#ffffff",
+  "start_url": "sadaqa-pwa",
+  "theme_color": "#6066d0",
   "icons": [
     {
       "src": "https://ais-dev-qnjfynyupmulcjgvakekkq-426437274188.europe-west2.run.app/favicon.ico",
@@ -21,5 +21,13 @@
       "is256x256": false,
       "is192x192": false
     }
+  ],
+  "lang": "ar",
+  "display_override": [
+    "fullscreen",
+    "browser",
+    "window-controls-overlay",
+    "minimal-ui",
+    "standalone"
   ]
 }
